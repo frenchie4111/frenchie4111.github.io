@@ -86,3 +86,5 @@ Personally I have been managing this by keeping my own local fork of the project
 The other major problem I have is that the only users who can customize ness are people willing to have their own local fork, install the build tool chain, and sign their own apps (or are willing to deal with unsigned apps and can put up with all the jankiness). It is another even harder thing to ship a way for any user to customize using a similar system. If anyone has any good ideas on how to build this, I am all ears.
 
 Thanks again for reading my rants dear listeners, as always I offer no good answers and only a load of new questions. If you get a chance to check out blank slate, or anything else I have been working on, I would love it if you reached out to me: [mdl0394@gmail.com](mailto:mdl0394@gmail.com)
+
+<div style="height: 50vh;" aria-hidden="true"></div>
