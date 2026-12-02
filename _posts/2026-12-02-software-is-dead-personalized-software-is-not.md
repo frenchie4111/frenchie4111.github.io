@@ -87,4 +87,9 @@ The other major problem I have is that the only users who can customize ness are
 
 Thanks again for reading my rants dear listeners, as always I offer no good answers and only a load of new questions. If you get a chance to check out blank slate, or anything else I have been working on, I would love it if you reached out to me: [mdl0394@gmail.com](mailto:mdl0394@gmail.com)
 
-<div style="height: 50vh;" aria-hidden="true"></div>
+<br/>
+<br/>
+<br/>
+<br/>
+<br/>
+<br/>
