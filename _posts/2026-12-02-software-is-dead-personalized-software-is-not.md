@@ -35,7 +35,7 @@ I believe that in the future we will all have software that is personalized spec
 
 That's the idea that spawned a project that I call [**Blank Slate**](https://github.com/frenchie4111/blank-slate). The idea was "what if I could download an app that is literally empty, tell it what I want it to be, and it will become the app I wanted". So rather than something like lovable where they are more focused on building apps for someone else (or something like [major](https://www.major.build) which is the same but for enterprise), I wanted something for **me**. The guy who has sat through literally 10 app store approvals this year just because he wanted to get an app onto his girlfriend's phone.
 
-<video src="/images/software-is-dead/blank-slate-demo.mp4" controls muted playsinline preload="metadata" style="width: 320px; max-width: 100%; display: block; margin: 1em auto;"></video>
+<video src="/images/software-is-dead/blank-slate-demo.mp4" autoplay loop muted playsinline controls style="width: 320px; max-width: 100%; display: block; margin: 2.5em auto 2em;"></video>
 
 This app is intended mostly to be a personal prototype, to help me explore the ideas in this space and understand what might actually be possible today.
 
