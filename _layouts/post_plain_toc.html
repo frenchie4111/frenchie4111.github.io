@@ -16,9 +16,20 @@ layout: home
             {% endif %}
         {% endif %}
 
-        <h2>Table of Contents</h2>
-        {% include toc.html html=content h_min=2 item_class="toc_item_%level%" %}
+        {% assign toc_marker = '<!-- toc -->' %}
+        {% if content contains toc_marker %}
+            {% assign content_parts = content | split: toc_marker %}
+            {{ content_parts[0] }}
 
-        {{ content }}
+            <h2>Table of Contents</h2>
+            {% include toc.html html=content h_min=2 item_class="toc_item_%level%" %}
+
+            {{ content_parts[1] }}
+        {% else %}
+            <h2>Table of Contents</h2>
+            {% include toc.html html=content h_min=2 item_class="toc_item_%level%" %}
+
+            {{ content }}
+        {% endif %}
     </div>
 </div>

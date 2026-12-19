@@ -15,6 +15,8 @@ The insight that generated the quote above is something like: the actual interes
 
 In this essay I want to look at how we can "share the prompt" rather than the "AI email". This idea started in the industry a while ago as the spec-as-source concept, but has since seemed to entirely die off. I want to propose a new abstraction I am calling conversation-as-source. As in: what if we maintain & share the agent conversations along with their output code?
 
+<!-- toc -->
+
 ## Previous thoughts on this direction "Spec-as-source"
 
 To start with let's talk about spec-as-source. [Birgitta Böckeler](https://birgitta.info/) wrote an [excellent post](https://martinfowler.com/articles/exploring-gen-ai/sdd-3-tools.html) exploring the state of the art as of about a year ago.
